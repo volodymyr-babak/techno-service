@@ -219,20 +219,20 @@ strong { color: var(--ink); font-weight: 700; }
 
 /* ---------- Prices ---------- */
 .price-block { background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow-sm); border: 1px solid var(--line-soft); overflow: hidden; }
-.price-block .ph { display: flex; align-items: center; gap: .8rem; padding: 1.1rem 1.5rem; background: var(--indigo-50); border-bottom: 1px solid var(--line-soft); }
-.price-block .ph .ico { width: 40px; height: 40px; flex: none; border-radius: 11px; display: grid; place-items: center; background: var(--grad-indigo); color: #fff; }
+.price-block .ph { display: flex; align-items: center; gap: .8rem; padding: 1.1rem 1.5rem; background: var(--navy); border-bottom: 1px solid var(--line-soft); }
+.price-block .ph .ico { width: 40px; height: 40px; flex: none; border-radius: 10px; display: grid; place-items: center; background: rgba(94,234,212,.16); color: var(--teal-300); }
 .price-block .ph .ico svg { width: 22px; height: 22px; }
-.price-block .ph h3 { font-size: 1.15rem; }
+.price-block .ph h3 { font-size: 1.15rem; color: #fff; }
 .price-list { padding: .5rem 1.5rem 1.2rem; }
 .price-row { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: .8rem 0; border-bottom: 1px dashed var(--line); }
 .price-row:last-child { border-bottom: 0; }
 .price-row .name { color: var(--ink-soft); }
 .price-row .name b { display: block; color: var(--ink); font-weight: 600; }
 .price-row .name span { font-size: .85rem; color: var(--ink-mute); }
-.price-row .val { font-family: var(--font-display); font-weight: 700; color: var(--indigo-700); white-space: nowrap; }
+.price-row .val { font-family: var(--font-display); font-weight: 700; color: var(--teal-700); white-space: nowrap; }
 .price-row .val small { font-weight: 600; color: var(--ink-mute); font-size: .72em; }
-.price-note { display: flex; gap: .8rem; align-items: flex-start; margin-top: 1.8rem; background: var(--orange-50); border: 1px solid #f7d4ad; color: #9a5314; border-radius: var(--radius-sm); padding: 1rem 1.3rem; font-size: .92rem; }
-.price-note svg { flex: none; width: 22px; height: 22px; margin-top: 1px; color: var(--orange-600); }
+.price-note { display: flex; gap: .8rem; align-items: flex-start; margin-top: 1.8rem; background: var(--teal-50); border: 1px solid #c8efe9; color: #0f5f59; border-radius: var(--radius-sm); padding: 1rem 1.3rem; font-size: .92rem; }
+.price-note svg { flex: none; width: 22px; height: 22px; margin-top: 1px; color: var(--teal-700); }
 
 /* ---------- Why us band ---------- */
 .why { background: var(--grad-dark); color: #fff; border-radius: var(--radius-lg); padding: clamp(2rem, 5vw, 3.6rem); position: relative; overflow: hidden; }

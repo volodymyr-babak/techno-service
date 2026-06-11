@@ -235,11 +235,10 @@ strong { color: var(--ink); font-weight: 700; }
 .price-note svg { flex: none; width: 22px; height: 22px; margin-top: 1px; color: var(--teal-700); }
 
 /* ---------- Why us band ---------- */
-.why { background: var(--grad-dark); color: #fff; border-radius: var(--radius-lg); padding: clamp(2rem, 5vw, 3.6rem); position: relative; overflow: hidden; }
-.why::before { content: ""; position: absolute; width: 360px; height: 360px; right: -90px; top: -120px; background: radial-gradient(circle, rgba(58,71,255,.45), transparent 70%); filter: blur(40px); }
-.why::after { content: ""; position: absolute; width: 320px; height: 320px; left: -90px; bottom: -130px; background: radial-gradient(circle, rgba(255,122,24,.3), transparent 70%); filter: blur(40px); }
+.why { background: var(--grad-navy); color: #fff; border-radius: var(--radius-lg); padding: clamp(2rem, 5vw, 3.6rem); position: relative; overflow: hidden; }
+.why::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px); background-size: 34px 34px; mask-image: radial-gradient(ellipse 80% 70% at 70% 20%, #000 20%, transparent 75%); }
 .why h2 { color: #fff; }
-.why .eyebrow { color: var(--orange); }
+.why .eyebrow { color: var(--teal-300); }
 .why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.6rem; margin-top: 2.4rem; position: relative; }
 @media (max-width: 880px) { .why-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 460px) { .why-grid { grid-template-columns: 1fr; } }

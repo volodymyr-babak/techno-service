@@ -291,7 +291,7 @@ strong { color: var(--ink); font-weight: 700; }
 .map-card .label .go svg { width: 1.05em; height: 1.05em; }
 
 /* ---------- Footer ---------- */
-.site-footer { background: var(--indigo-900); color: rgba(255,255,255,.72); padding-block: clamp(3rem, 5vw, 4.5rem) 2rem; margin-top: clamp(3rem, 6vw, 6rem); }
+.site-footer { background: var(--navy-900); color: rgba(255,255,255,.72); padding-block: clamp(3rem, 5vw, 4.5rem) 2rem; margin-top: clamp(3rem, 6vw, 6rem); }
 .footer-top { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 2.5rem; }
 @media (max-width: 760px) { .footer-top { grid-template-columns: 1fr; gap: 2rem; } }
 .footer-brand .brand { color: #fff; }
@@ -300,7 +300,7 @@ strong { color: var(--ink); font-weight: 700; }
 .footer-col h4 { color: #fff; font-family: var(--font-body); font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 1.1rem; font-weight: 700; }
 .footer-col li { margin-bottom: .65rem; }
 .footer-col a, .footer-col address { color: rgba(255,255,255,.7); font-style: normal; font-size: .95rem; transition: color .2s; }
-.footer-col a:hover { color: var(--orange); }
+.footer-col a:hover { color: var(--teal-300); }
 .footer-bottom { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; align-items: center; margin-top: 2.8rem; padding-top: 1.6rem; border-top: 1px solid rgba(255,255,255,.12); font-size: .85rem; color: rgba(255,255,255,.5); }
 
 /* ---------- Reveal ---------- */

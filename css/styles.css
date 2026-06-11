@@ -211,8 +211,8 @@ strong { color: var(--ink); font-weight: 700; }
 @media (max-width: 880px) { .steps { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 480px) { .steps { grid-template-columns: 1fr; } }
 .step { position: relative; padding-top: 1rem; }
-.step .num { font-family: var(--font-display); font-weight: 800; font-size: 2.6rem; line-height: 1; color: transparent; -webkit-text-stroke: 2px var(--indigo-400); margin-bottom: .8rem; }
-.step .ico { width: 50px; height: 50px; border-radius: 14px; display: grid; place-items: center; background: var(--surface); color: var(--indigo); box-shadow: var(--shadow-sm); margin-bottom: 1rem; }
+.step .num { font-family: var(--font-display); font-weight: 800; font-size: 2.6rem; line-height: 1; color: transparent; -webkit-text-stroke: 2px var(--teal-500); margin-bottom: .8rem; }
+.step .ico { width: 50px; height: 50px; border-radius: 12px; display: grid; place-items: center; background: var(--surface); color: var(--teal-700); box-shadow: var(--shadow-sm); margin-bottom: 1rem; }
 .step .ico svg { width: 26px; height: 26px; }
 .step h3 { font-size: 1.15rem; margin-bottom: .4rem; }
 .step p { font-size: .94rem; }

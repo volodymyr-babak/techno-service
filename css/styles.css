@@ -1,6 +1,6 @@
 /* =================================================================
    ТехноСервіс — ремонт ноутбуків та офісної техніки, Київ
-   Design system: energetic tech-service, indigo + orange
+   Design system: corporate-trust tech-service, navy + teal
    Fonts: Rubik (display) + Manrope (body) — Cyrillic support
    ================================================================= */
 
@@ -10,9 +10,7 @@
   --ink-mute:   #8a92ad;
 
   --navy-900:   #0f1c40;
-  --navy-800:   #122047;
   --navy:       #13224f;
-  --navy-700:   #1b2c5e;
 
   --teal-700:   #0f766e;
   --teal:       #0d9488;

@@ -177,10 +177,11 @@ strong { color: var(--ink); font-weight: 700; }
 
 /* ---------- Logos strip ---------- */
 .brands { border-block: 1px solid var(--line); background: var(--surface); }
-.brands .wrap { display: flex; align-items: center; flex-wrap: wrap; gap: 1.2rem 2.4rem; padding-block: 1.6rem; justify-content: center; }
-.brands span.lbl { font-size: .82rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-mute); font-weight: 700; }
-.brands .b { font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; color: var(--ink-mute); opacity: .8; letter-spacing: .01em; transition: color .2s, opacity .2s; }
-.brands .b:hover { color: var(--indigo); opacity: 1; }
+.brands .wrap { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem 2rem; padding-block: 1.5rem; justify-content: center; }
+.brands span.lbl { font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-mute); font-weight: 700; padding-right: 1.6rem; border-right: 1px solid var(--line); }
+.brands .b { font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; color: var(--ink-mute); opacity: .85; transition: color .2s, opacity .2s; }
+.brands .b:hover { color: var(--teal-700); opacity: 1; }
+@media (max-width: 620px) { .brands span.lbl { border-right: 0; padding-right: 0; width: 100%; text-align: center; } }
 
 /* ---------- Cards / services ---------- */
 .grid { display: grid; gap: clamp(1rem, 2.2vw, 1.5rem); }

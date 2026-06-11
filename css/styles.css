@@ -192,19 +192,19 @@ strong { color: var(--ink); font-weight: 700; }
 
 .svc {
   background: var(--surface); border-radius: var(--radius); padding: clamp(1.5rem, 3vw, 2rem);
-  box-shadow: var(--shadow-sm); border: 1px solid var(--line-soft);
+  box-shadow: var(--shadow-sm); border: 1px solid var(--line);
   transition: transform .35s var(--ease), box-shadow .35s var(--ease), border-color .35s;
   position: relative; overflow: hidden;
 }
-.svc::after { content: ""; position: absolute; left: 0; top: 0; height: 4px; width: 100%; background: var(--grad-indigo); transform: scaleX(0); transform-origin: left; transition: transform .35s var(--ease); }
-.svc:hover { transform: translateY(-5px); box-shadow: var(--shadow); border-color: transparent; }
+.svc::after { content: ""; position: absolute; left: 0; top: 0; height: 3px; width: 100%; background: var(--grad-teal); transform: scaleX(0); transform-origin: left; transition: transform .35s var(--ease); }
+.svc:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--teal-50); }
 .svc:hover::after { transform: scaleX(1); }
-.svc .ico { width: 56px; height: 56px; border-radius: 15px; display: grid; place-items: center; background: var(--indigo-50); color: var(--indigo); margin-bottom: 1.2rem; transition: background .35s, color .35s; }
-.svc:hover .ico { background: var(--grad-indigo); color: #fff; }
+.svc .ico { width: 54px; height: 54px; border-radius: 12px; display: grid; place-items: center; background: var(--teal-50); color: var(--teal-700); margin-bottom: 1.2rem; transition: background .35s, color .35s; }
+.svc:hover .ico { background: var(--grad-teal); color: #fff; }
 .svc .ico svg { width: 28px; height: 28px; }
 .svc h3 { margin-bottom: .5rem; }
 .svc p { font-size: .96rem; }
-.svc .from { display: inline-block; margin-top: 1rem; font-weight: 700; color: var(--orange-600); font-size: .92rem; }
+.svc .from { display: inline-block; margin-top: 1rem; font-weight: 700; color: var(--teal-700); font-size: .92rem; }
 
 /* ---------- Process steps ---------- */
 .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(1rem, 2.4vw, 1.6rem); counter-reset: step; }

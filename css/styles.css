@@ -261,33 +261,33 @@ strong { color: var(--ink); font-weight: 700; }
 .contact-list { display: grid; gap: 1rem; }
 .contact-item { display: flex; gap: 1rem; align-items: flex-start; background: var(--surface); border: 1px solid var(--line-soft); border-radius: var(--radius); padding: 1.2rem 1.4rem; box-shadow: var(--shadow-sm); transition: transform .3s var(--ease), box-shadow .3s var(--ease); }
 .contact-item:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
-.contact-item .ico { flex: none; width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; background: var(--indigo-50); color: var(--indigo); }
+.contact-item .ico { flex: none; width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; background: var(--teal-50); color: var(--teal-700); }
 .contact-item .ico svg { width: 22px; height: 22px; }
 .contact-item .k { font-size: .76rem; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-mute); }
 .contact-item .v { font-weight: 700; color: var(--ink); font-size: 1.02rem; }
-.contact-item .v a:hover { color: var(--indigo-700); }
+.contact-item .v a:hover { color: var(--teal-700); }
 
 .form { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: clamp(1.6rem, 3vw, 2.4rem); box-shadow: var(--shadow); }
 .field { margin-bottom: 1.05rem; }
 .field label { display: block; font-size: .88rem; font-weight: 700; color: var(--ink); margin-bottom: .4rem; }
 .field input, .field textarea { width: 100%; font: inherit; color: var(--ink); padding: .8em 1em; border-radius: var(--radius-sm); border: 1.5px solid var(--line); background: var(--surface-2); transition: border-color .2s, box-shadow .2s, background .2s; }
 .field textarea { resize: vertical; min-height: 110px; }
-.field input:focus, .field textarea:focus { outline: none; border-color: var(--indigo); background: #fff; box-shadow: 0 0 0 4px rgba(58,71,255,.12); }
+.field input:focus, .field textarea:focus { outline: none; border-color: var(--teal); background: #fff; box-shadow: 0 0 0 4px rgba(13,148,136,.14); }
 .form .btn { width: 100%; justify-content: center; margin-top: .3rem; }
 .form-note { font-size: .82rem; color: var(--ink-mute); margin-top: 1rem; text-align: center; }
 
 /* map card (reused approach) */
-.map-card { position: relative; display: block; margin-top: 1.2rem; border-radius: var(--radius); overflow: hidden; min-height: 220px; border: 1px solid var(--line); box-shadow: var(--shadow); background: var(--grad-dark); transition: transform .3s var(--ease), box-shadow .3s var(--ease); }
+.map-card { position: relative; display: block; margin-top: 1.2rem; border-radius: var(--radius); overflow: hidden; min-height: 220px; border: 1px solid var(--line); box-shadow: var(--shadow); background: var(--grad-navy); transition: transform .3s var(--ease), box-shadow .3s var(--ease); }
 .map-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
-.map-card::before { content: ""; position: absolute; inset: 0; opacity: .5; background-image: linear-gradient(rgba(107,118,255,.18) 1px, transparent 1px), linear-gradient(90deg, rgba(107,118,255,.18) 1px, transparent 1px); background-size: 36px 36px; mask-image: radial-gradient(ellipse 70% 80% at 30% 40%, #000, transparent 75%); }
-.map-card .pin { position: absolute; top: 24%; left: 30%; width: 50px; height: 50px; border-radius: 50% 50% 50% 0; background: var(--grad-orange); rotate: -45deg; display: grid; place-items: center; box-shadow: 0 10px 24px -6px rgba(0,0,0,.5); animation: pin-bob 3s var(--ease) infinite; }
+.map-card::before { content: ""; position: absolute; inset: 0; opacity: .5; background-image: linear-gradient(rgba(94,234,212,.18) 1px, transparent 1px), linear-gradient(90deg, rgba(94,234,212,.18) 1px, transparent 1px); background-size: 36px 36px; mask-image: radial-gradient(ellipse 70% 80% at 30% 40%, #000, transparent 75%); }
+.map-card .pin { position: absolute; top: 24%; left: 30%; width: 50px; height: 50px; border-radius: 50% 50% 50% 0; background: var(--grad-teal); rotate: -45deg; display: grid; place-items: center; box-shadow: 0 10px 24px -6px rgba(0,0,0,.5); animation: pin-bob 3s var(--ease) infinite; }
 .map-card .pin svg { rotate: 45deg; width: 24px; height: 24px; color: #fff; }
 .map-card .pin::after { content: ""; position: absolute; bottom: -22px; left: 50%; translate: -50% 0; rotate: 45deg; width: 16px; height: 6px; border-radius: 50%; background: rgba(0,0,0,.3); filter: blur(3px); }
 @keyframes pin-bob { 0%,100% { translate: 0 0; } 50% { translate: 0 -8px; } }
 .map-card .label { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: 1.1rem 1.4rem; background: linear-gradient(transparent, rgba(12,16,48,.88) 40%); color: #fff; }
 .map-card .label b { font-weight: 700; font-size: .98rem; }
 .map-card .label span { font-size: .85rem; color: rgba(255,255,255,.72); display: block; }
-.map-card .label .go { display: inline-flex; align-items: center; gap: .45em; white-space: nowrap; font-weight: 700; font-size: .9rem; color: var(--orange); }
+.map-card .label .go { display: inline-flex; align-items: center; gap: .45em; white-space: nowrap; font-weight: 700; font-size: .9rem; color: var(--teal-300); }
 .map-card .label .go svg { width: 1.05em; height: 1.05em; }
 
 /* ---------- Footer ---------- */

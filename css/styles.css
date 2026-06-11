@@ -248,9 +248,9 @@ strong { color: var(--ink); font-weight: 700; }
 .why-item span { font-size: .92rem; color: rgba(255,255,255,.72); }
 
 /* ---------- CTA ---------- */
-.cta { background: var(--grad-indigo); color: #fff; border-radius: var(--radius-lg); padding: clamp(2.5rem, 6vw, 4.2rem); text-align: center; position: relative; overflow: hidden; }
-.cta::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,.1) 1.4px, transparent 1.4px); background-size: 24px 24px; mask-image: radial-gradient(ellipse 60% 100% at 50% 0%, #000, transparent 70%); }
-.cta::after { content: ""; position: absolute; width: 320px; height: 320px; bottom: -150px; right: -60px; background: radial-gradient(circle, rgba(255,122,24,.45), transparent 70%); filter: blur(50px); }
+.cta { background: var(--grad-navy); color: #fff; border-radius: var(--radius-lg); padding: clamp(2.5rem, 6vw, 4.2rem); text-align: center; position: relative; overflow: hidden; }
+.cta::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px); background-size: 30px 30px; mask-image: radial-gradient(ellipse 70% 100% at 50% 0%, #000, transparent 72%); }
+.cta::after { content: ""; position: absolute; width: 320px; height: 320px; bottom: -150px; right: -60px; background: radial-gradient(circle, rgba(20,184,166,.35), transparent 70%); filter: blur(50px); }
 .cta h2 { color: #fff; position: relative; }
 .cta p { color: rgba(255,255,255,.85); max-width: 52ch; margin: 1.1rem auto 0; position: relative; }
 .cta-actions { display: flex; gap: .9rem; justify-content: center; flex-wrap: wrap; margin-top: 2.2rem; position: relative; }

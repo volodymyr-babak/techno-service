@@ -34,8 +34,8 @@
     reveals.forEach((el) => el.classList.add('in'));
   }
 
-  const form = document.querySelector('form[data-mailto]');
-  if (form) {
+  const forms = document.querySelectorAll('form[data-mailto]');
+  forms.forEach((form) => {
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       const to = form.getAttribute('data-mailto');
@@ -49,7 +49,7 @@
       );
       window.location.href = 'mailto:' + to + '?subject=' + subject + '&body=' + body;
     });
-  }
+  });
 
   const y = document.querySelector('[data-year]');
   if (y) y.textContent = new Date().getFullYear();

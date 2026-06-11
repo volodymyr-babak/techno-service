@@ -124,7 +124,7 @@ strong { color: var(--ink); font-weight: 700; }
 .site-header { position: sticky; top: 0; z-index: 100; background: rgba(244,245,251,.75); backdrop-filter: saturate(150%) blur(14px); border-bottom: 1px solid transparent; transition: border-color .3s, background .3s; }
 .site-header.scrolled { border-bottom-color: var(--line); background: rgba(248,249,254,.92); }
 .nav { display: flex; align-items: center; gap: 1.4rem; height: 76px; }
-.brand { display: flex; align-items: center; gap: .7rem; font-family: var(--font-display); font-weight: 800; font-size: 1.25rem; letter-spacing: -.02em; color: var(--indigo-900); }
+.brand { display: flex; align-items: center; gap: .7rem; font-family: var(--font-display); font-weight: 800; font-size: 1.25rem; letter-spacing: -.02em; color: var(--navy); }
 .brand .logo-mark { width: 42px; height: 42px; display: grid; place-items: center; background: var(--navy); color: var(--teal-300); border-radius: 12px; box-shadow: var(--shadow-sm); }
 .brand .logo-mark svg { width: 24px; height: 24px; }
 .brand small { display: block; font-family: var(--font-body); font-weight: 600; font-size: .64rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-mute); margin-top: 1px; }
